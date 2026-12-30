@@ -6,8 +6,14 @@
 
 Ingeniero en Informática | Analista Programador | Chile 🇨🇱
 
+<img src="assets/profile-banner.svg" width="100%" alt="Diseñar, integrar y construir: servicios backend, datos e IA." />
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=15&amp;duration=3000&amp;pause=1800&amp;color=5BAA91&amp;center=true&amp;vCenter=true&amp;width=580&amp;height=32&amp;lines=Arquitectura+de+microservicios;Integraci%C3%B3n+de+sistemas;Inteligencia+artificial+aplicada" alt="Microservicios, integración de sistemas e inteligencia artificial aplicada" />
+
 [![GitHub](https://img.shields.io/badge/GitHub-rod--cofre-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rod-cofre)
 [![Repositories](https://img.shields.io/badge/Explorar-repositorios-466C64?style=flat-square&logo=github&logoColor=white)](https://github.com/rod-cofre?tab=repositories)
+
+[Portafolio](#portafolio) · [Tecnologías](#stack-tecnológico) · [Experiencia](#experiencia) · [Actividad](#actividad-en-github)
 
 </div>
 
@@ -67,6 +73,25 @@ Agosto 2019 — 2023
 
 **INACAP** · Ingeniería en Informática  
 Marzo 2023 — Diciembre 2024
+
+## Actividad en GitHub
+
+[Ver calendario de contribuciones y actividad →](https://github.com/rod-cofre#js-contribution-activity)
+
+<details>
+<summary><b>Ver gráficos de actividad y contribuciones</b></summary>
+
+<div align="center">
+
+<a href="https://github.com/rod-cofre"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rod-cofre&amp;bg_color=101A23&amp;color=BAD0D2&amp;title_color=F0F7F6&amp;line=62D2A2&amp;point=6ABFE4&amp;area=true&amp;area_color=62D2A2&amp;hide_border=true&amp;radius=12&amp;custom_title=Contribuciones%20en%20los%20%C3%BAltimos%2031%20d%C3%ADas" width="100%" alt="Gráfico de contribuciones visibles de los últimos 31 días" /></a>
+
+<a href="https://github.com/rod-cofre"><img src="https://streak-stats.demolab.com/?user=rod-cofre&amp;theme=dark&amp;hide_border=true&amp;background=101A23&amp;ring=62D2A2&amp;fire=62D2A2&amp;currStreakLabel=62D2A2&amp;locale=es" width="75%" alt="Contribuciones totales visibles, racha actual y racha más larga" /></a>
+
+</div>
+
+Los gráficos se actualizan según la información disponible en el perfil público de GitHub. No representan necesariamente toda mi actividad profesional.
+
+</details>
 
 ## En qué estoy trabajando
 
