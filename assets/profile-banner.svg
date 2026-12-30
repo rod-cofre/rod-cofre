@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="216" viewBox="0 0 960 216" role="img" aria-labelledby="title desc">
+<title id="title">Software engineering: backend, integrations and applied AI</title>
+<desc id="desc">Ilustración conceptual de servicios API, datos e inteligencia artificial conectados.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101A23"/><stop offset="1" stop-color="#142F34"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#62D2A2"/><stop offset="1" stop-color="#6ABFE4"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#BCD5DC" stroke-opacity=".045"/></pattern>
+</defs>
+<rect width="960" height="216" rx="14" fill="url(#bg)"/>
+<rect width="960" height="216" rx="14" fill="url(#grid)"/>
+<rect x="31" y="30" width="44" height="4" rx="2" fill="url(#accent)"/>
+<text x="32" y="59" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#88CFC0">SOFTWARE ENGINEERING</text>
+<text x="30" y="103" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#F0F7F6">Diseñar. Integrar. Construir.</text>
+<text x="32" y="132" font-family="Arial,Helvetica,sans-serif" font-size="14.5" fill="#BAD0D2">Soluciones backend, aplicaciones y automatización.</text>
+<text x="32" y="168" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#81C9B4">Java / Python / TypeScript</text>
+<g transform="translate(588 31)" font-family="Arial,Helvetica,sans-serif">
+ <path d="M35 77H110 M145 77H225 M260 77H316" stroke="#65C9B1" stroke-width="2" stroke-dasharray="4 5"/>
+ <path d="M145 77V25H225 M145 77V129H225" fill="none" stroke="#65C9B1" stroke-opacity=".45" stroke-width="1.5"/>
+ <rect x="0" y="48" width="91" height="58" rx="9" fill="#203C40" stroke="#5FCBB1"/>
+ <text x="45.5" y="72" text-anchor="middle" font-size="12" fill="#E9F5F1" font-weight="700">API</text>
+ <text x="45.5" y="90" text-anchor="middle" font-size="10" fill="#A6C7C5">Services</text>
+ <rect x="107" y="48" width="80" height="58" rx="9" fill="#253C49" stroke="#74B5CB"/>
+ <text x="147" y="72" text-anchor="middle" font-size="12" fill="#E9F5F1" font-weight="700">Data</text>
+ <text x="147" y="90" text-anchor="middle" font-size="10" fill="#A6C7C5">Storage</text>
+ <rect x="203" y="48" width="105" height="58" rx="9" fill="#203C40" stroke="#5FCBB1"/>
+ <text x="255.5" y="72" text-anchor="middle" font-size="12" fill="#E9F5F1" font-weight="700">AI</text>
+ <text x="255.5" y="90" text-anchor="middle" font-size="10" fill="#A6C7C5">Automation</text>
+ <circle cx="187" cy="25" r="4" fill="#6CD6A5"/><circle cx="225" cy="25" r="3" fill="#6CD6A5"/>
+ <circle cx="187" cy="129" r="4" fill="#6ABFE4"/><circle cx="225" cy="129" r="3" fill="#6ABFE4"/>
+ <text x="154" y="152" text-anchor="middle" font-size="10" letter-spacing="1.2" fill="#A6C7C5">CONNECTED SYSTEMS</text>
+</g>
+</svg>
